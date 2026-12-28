@@ -1,15 +1,14 @@
 START
-    OUTPUT "MOBILE SAVINGS INTEREST CALCULATOR"
  
     INPUT savings_balance
  
     IF savings_balance < 0 OR savings_balance > 10000000 THEN
-        OUTPUT "Invalid savings balance"
+        OUTPUT "Invalid savings balance.Enter an amount between 0 and 10000000"
     ELSE
         INPUT early_withdrawal
  
         IF early_withdrawal != 0 AND early_withdrawal != 1 THEN
-            OUTPUT "Invalid withdrawal answer"
+            OUTPUT "Invalid withdrawal answer.Enter 1 for Yes or 0 for No."
         ELSE
             IF savings_balance <= 99999 THEN
                 SET rate = 0
@@ -36,13 +35,15 @@ START
             END IF
  
             CALCULATE new_balance = savings_balance + net_interest
- 
-            OUTPUT "Savings Balance:", savings_balance
-            OUTPUT "Interest Rate:", rate, "%"
-            OUTPUT "Interest Earned:", interest
-            OUTPUT "Early Withdrawal Penalty:", penalty
-            OUTPUT "Net Interest:", net_interest
-            OUTPUT "New Savings Balance:", new_balance
-        END IF
+ 	    
+            OUTPUT "----------- CUSTOMER SLIP -----------"
+            OUTPUT "Savings Balance (UGX):", savings_balance
+            OUTPUT "Interest Rate (%):", rate, "%"
+            OUTPUT "Interest Earned (UGX):", interest
+            OUTPUT "Early Withdrawal Penalty (UGX):", penalty
+            OUTPUT "Net Interest (UGX):", net_interest
+            OUTPUT "New Savings Balance (UGX):", new_balance
+            OUTPUT "-------------------------------------"
+
     END IF
 END
