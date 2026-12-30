@@ -1,0 +1,10 @@
+1 Problem Definition
+The customer may have problems determining how much interest could be earned on their savings. This can also be confusing if different interest rates are provided depending on how much money they save and there is a penalty for early withdrawals. It can also be time consuming and lead to mistakes if the customer needs to perform these calculations.
+
+2 Rules for Our Version
+	The savings balance must be between UGX 0 and UGX 10,000,000, inclusive.
+	A savings balance from UGX 0 to UGX 99,999 earns 0% interest.
+	A savings balance from UGX 100,000 to UGX 999,999 earns 1% interest.
+	A savings balance from UGX 1,000,000 to UGX 4,999,999 earns 2% interest.
+	A savings balance from UGX 5,000,000 to UGX 10,000,000 earns 3% interest
+	The early withdrawal choice must be either 1 for Yes or 0 for No.
