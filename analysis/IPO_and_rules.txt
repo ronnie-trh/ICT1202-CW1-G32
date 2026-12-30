@@ -1,7 +1,41 @@
 1 Problem Definition
 The customer may have problems determining how much interest could be earned on their savings. This can also be confusing if different interest rates are provided depending on how much money they save and there is a penalty for early withdrawals. It can also be time consuming and lead to mistakes if the customer needs to perform these calculations.
 
-2 Rules for Our Version
+
+2. INPUT PROCESS OUTPUT 
+
+INPUT 1: Savings balance
+PROCESS: Check that the amount is within the allowed range.
+OUTPUT: Valid balance message or error message.
+
+INPUT 2: Early withdrawal choice (1 = Yes, 0 = No)
+PROCESS: Check that the customer enters either 1 or 0.
+OUTPUT: Valid choice message or error message.
+
+INPUT 3: Savings balance
+PROCESS: Select the interest rate that matches the balance.
+OUTPUT: Applicable interest rate.
+
+INPUT 4: Savings balance and interest rate
+PROCESS: Calculate interest using balance * rate / 100.
+OUTPUT: Interest earned.
+
+INPUT 5: Early withdrawal choice
+PROCESS: Check whether an early withdrawal penalty applies.
+OUTPUT: Penalty amount.
+
+INPUT 6: Interest and penalty
+PROCESS: Work out the net interest using the project rules.
+OUTPUT: Net interest.
+
+INPUT 7: Savings balance and net interest
+PROCESS: Add the net interest to the savings balance.
+OUTPUT: New savings balance.
+
+
+
+
+3.Rules for Our Version
 	The savings balance must be between UGX 0 and UGX 10,000,000, inclusive.
 	A savings balance from UGX 0 to UGX 99,999 earns 0% interest.
 	A savings balance from UGX 100,000 to UGX 999,999 earns 1% interest.
