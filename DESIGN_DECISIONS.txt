@@ -1,0 +1,21 @@
+DESIGN DECISIONS
+
+Course Unit: ICT1202 Group: 32 Case 12: Mobile Money Charges Version: F
+
+Decision 1: Choice of data types We chose: To use int for savings balance, penalty and early withdrawal, and double for interest calculations. We also considered: Using int for all variables. Why: Interest calculations may produce decimal values. Using double helps us get more accurate results.
+
+Decision 2: Validation of savings balance We chose: To use an if statement with the OR operator (||) to check the savings balance. We also considered: Using two separate if statements. Why: This makes it easier to reject amounts below zero or above UGX 10,000,000 using one condition.
+
+Decision 3: Early withdrawal input We chose: To use 1 for Yes and 0 for No. We also considered: Using Y for Yes and N for No. Why: Using numbers makes it easier to enter and check the user’s answer.
+
+Decision 4: Selection of interest rate We chose: To use if, else if and else statements to select the interest rate. We also considered: Using separate if statements. Why: This helps the program select only one correct interest rate depending on the savings balance.
+
+Decision 5: Calculation of interest We chose: To multiply the savings balance by the interest rate and divide by 100. We also considered: Using interest rates in decimal form. Why: Using percentages makes the calculation easier to understand.
+
+Decision 6: Early withdrawal penalty We chose: To use an if-else statement to charge UGX 5,000 for early withdrawal and zero when there is no early withdrawal. We also considered: Using separate if statements. Why: There are only two possible answers, making if-else simple and suitable.
+
+Decision 7: Handling negative net interest We chose: To set net interest to zero if the penalty is greater than the interest earned. We also considered: Checking whether the interest is greater than the penalty before subtracting. Why: This prevents negative net interest and protects the customer’s original savings balance.
+
+Decision 8: Displaying the customer slip We chose: To display all the transaction details using printf statements after checking that the inputs are valid. We also considered: Displaying only the new savings balance. Why: Showing all the details helps the customer understand how the new savings balance was calculated. It also makes testing the program easier.
+
+Conclusion We used simple decision-making statements to develop a program that calculates savings interest, applies penalties, checks user inputs and displays the customer slip. Our choices made the program easy to understand, test and maintain.
