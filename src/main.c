@@ -18,7 +18,8 @@ int main(void)
     // IF savings_balance < 0 OR savings_balance > 10000000
     if (savings_balance < 0 || savings_balance > 10000000)
     {
-        printf("Invalid savings balance. Enter an amount between 0 and 10000000.\n");
+        printf("Invalid negative balance. Enter an amount between 0 and 10000000.\n");
+        printf("No slip is printed for the amount entered.");
     }
     else
     {
@@ -29,7 +30,8 @@ int main(void)
         // IF early_withdrawal != 0 AND early_withdrawal != 1
         if (early_withdrawal != 0 && early_withdrawal != 1)
         {
-            printf("Invalid withdrawal answer. Enter 1 for Yes or 0 for No.\n");
+            printf("Invalid early withdrawal answer.\n");
+            printf("Enter valid digits 1 for Yes or 0 for No.");
         }
         else
         {
