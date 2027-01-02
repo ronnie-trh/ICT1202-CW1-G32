@@ -1,1 +1,5 @@
-Designed and developed the flowchart for the savings funds program,showing the program logic, input validation, decision making processes and outputd
+Name: KIZZA OSCAR
+Reg,number: VU-BIT-2607-1438-DAY
+Role: Designer
+What i produced:
+Designed and developed the flowchart for the savings funds program,showing the program logic, input validation, decision making processes and outputs.
