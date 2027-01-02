@@ -1,0 +1,8 @@
+Name: TAREMWA RONNIE
+Reg. number: VU-BSF-2607-3543-DAY
+Role: GROUP LEADER
+What I produced:
+- setup folders and starter files
+- Improved pseudocode validation and customer slip output
+- Added an IPO table
+- added improved mobile savings interest flowchart
