@@ -1,0 +1,8 @@
+1 Name: TAREMWA JORAM
+2 Reg.number: VU-BIT-2607-3746-DAY
+3 Role: cording
+4 What i produced
+5 -Added initial mobile savings pseudocode
+6 -Run the C program for the mobile savings interest
+7 -improved mobile saving interest in C program. 
+8- I did the personal tests to run the codes.
