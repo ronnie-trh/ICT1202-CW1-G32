@@ -1,0 +1,24 @@
+INDIVIDUAL CONTRIBUTION STATEMENT
+
+Name: ATUHAIRWE Jasper
+Registration Number: VU-BAV-2611-2695-DAY
+Group: 32
+Case: 12 – Mobile Money Charges, Version F
+Role: Testing and Documentation
+
+MY CONTRIBUTION
+
+- Tested the program using the provided test-data sheet.
+- Completed my personal Row 5 test and uploaded the testing screenshots to GitHub.
+- Checked the interest calculations, penalties and input validation.
+- Prepared the group design decisions and helped prepare the README documentation.
+
+KNOWLEDGE GAINED
+
+I gained knowledge in C programming, decision-making statements, program testing and using GitHub for group work.
+
+MAIN COMMIT IDs
+
+Design decisions: 5daeb29
+Testing: [Commit ID]
+README: [Commit ID]
