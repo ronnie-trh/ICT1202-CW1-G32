@@ -1,0 +1,8 @@
+Name: Zalwango Sherinah
+Reg no. VU-DIT-2607-1525-DAY
+Role: Pseudocode
+What i produced
+-Added initial mobile savings pseudocode
+-Added problem definition and rules
+-Improved problem definition and rules
+
